@@ -5,6 +5,8 @@
 `Allow network notifications` must be enabled in `Security` panel of Growl configuration.  
 A password can be set by activating `Require password for LAN apps` and creating a password in `Password Manager`.
 
+![Growl network configuration](http://jeanchristophegay.com/images/notifier.growl.windows.configuration.PNG)
+
 ## Maven notifier configuration
 
 In `maven-notifier.properties`, use :
