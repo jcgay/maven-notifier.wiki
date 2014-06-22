@@ -12,6 +12,7 @@ A password can be set by activating `Require password for LAN apps` and creating
 In `maven-notifier.properties`, use :
 
 - `notifier.growl.host` = the targeted Growl instance, for example `192.168.1.24` (It is set to `localhost` by default).
+- `notifier.growl.port` = listening port (`23053` by default).
 - `notifier.growl.password` = the configured password (if any).
 
 ## Error messages
