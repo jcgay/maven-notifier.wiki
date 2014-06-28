@@ -1,5 +1,8 @@
 #Pushbullet
 
+![pushbullet success](http://jeanchristophegay.com/images/notifier.pushbullet.success.png)
+![pushbullet failure](http://jeanchristophegay.com/images/notifier.pushbullet.failure.png)
+
 ## Maven notifier configuration
 
 In `maven-notifier.properties`, use :

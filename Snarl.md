@@ -1,5 +1,7 @@
 #Snarl
 
+![Snarl](http://jeanchristophegay.com/images/notifier.snarl.success.png)  ![Snarl fail](http://jeanchristophegay.com/images/notifier.snarl.failure.png)
+
 ## Snarl configuration
 
 Go into `Snarl Preferences`, `Options`, `Network`.  

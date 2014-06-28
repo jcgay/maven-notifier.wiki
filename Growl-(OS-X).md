@@ -1,5 +1,7 @@
 #Growl for OSX
 
+![Growl success](http://jeanchristophegay.com/images/notifier.growl_.success.png)  ![Growl fail](http://jeanchristophegay.com/images/notifier.growl_.fail_.png)
+
 ## Growl configuration
 
 `Listen for incoming notifications` must be enabled in `Networks` panel of Growl `Settings`.  

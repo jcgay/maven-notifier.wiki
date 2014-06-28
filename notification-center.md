@@ -1,5 +1,7 @@
 #notification-center
 
+![terminal-notifier](http://jeanchristophegay.com/images/notifier.notification-center.success.png)  ![terminal-notifier fail](http://jeanchristophegay.com/images/notifier.notification-center.failure.png)
+
 ## Installation
 
 Need to have [terminal-notifier](https://github.com/alloy/terminal-notifier) installed. 
