@@ -25,3 +25,4 @@ The implementation can be override at runtime.
 - [Pushbullet](https://github.com/jcgay/maven-notifier/wiki/Pushbullet)
 - [notify-send](https://github.com/jcgay/maven-notifier/wiki/notify-send)
 - [notification-center](https://github.com/jcgay/maven-notifier/wiki/notification-center)
+- [System Tray](https://github.com/jcgay/maven-notifier/wiki/system-tray)
