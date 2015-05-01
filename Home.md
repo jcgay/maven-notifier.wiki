@@ -6,7 +6,7 @@ A collection of notifiers for Maven 3.x.
 
 If needed, configuration can be done by creating a `maven-notifier.properties` file in your `~/.m2` folder and using keys:
 
-- `notifier.implementation` = which implementation to use. (`growl`, `notificationcenter`, `notifysend`, `systemtray`, `snarl`, `pushbullet`, `kdialog`, `notifu`).
+- `notifier.implementation` = which implementation to use. (`growl`, `notificationcenter`, `notifysend`, `systemtray`, `snarl`, `pushbullet`, `kdialog`, `notifu`, `anybar`).
 - `notifier.message.short` = true/false. Choose between a full description with each module summary or a short one just reflecting the build status. (`true` by default)
 - `notifier.threshold` = a time in second under which a build will not fire a notification. (`-1` by default meaning a notification will always be sent). If set to `10` for example, no notification will be triggered if the build ends before `10s`.
 
@@ -29,3 +29,4 @@ The implementation can be override at runtime.
 - [System Tray](https://github.com/jcgay/send-notification/wiki/System-tray)
 - [notifu](https://github.com/jcgay/send-notification/wiki/notifu)
 - [Kdialog](https://github.com/jcgay/send-notification/wiki/kdialog)
+- [AnyBar](https://github.com/jcgay/send-notification/wiki/anybar)
