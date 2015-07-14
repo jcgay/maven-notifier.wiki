@@ -18,6 +18,29 @@ The implementation can be override at runtime.
 
 	mvn package -DnotifyWith=growl    
 
+## Default notifiers
+
+send-notification will try to find an available notifier on running os.
+
+OS X:
+
+- Growl,
+- Notification Center (with terminal-notifier)
+- System Tray
+
+Linux:
+
+- Kdialog,
+- notify-send,
+- System Tray
+
+Windows:
+
+- Snarl,
+- Growl,
+- Toaster,
+- System Tray
+
 # Notifiers Configuration
 
 - [Growl (Windows)](https://github.com/jcgay/send-notification/wiki/Growl-\(Windows\))
