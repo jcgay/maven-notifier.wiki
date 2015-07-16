@@ -20,7 +20,7 @@ The implementation can be override at runtime.
 
 ## Default notifiers
 
-send-notification will try to find an available notifier on running os.
+maven-notifier will try to find an available notifier on running os.
 
 OS X:
 
