@@ -6,7 +6,7 @@ A collection of notifiers for Maven 3.x.
 
 If needed, configuration can be done by creating a `maven-notifier.properties` file in your `~/.m2` folder and using keys:
 
-- `notifier.implementation` = which implementation to use. (`growl`, `notificationcenter`, `simplenc`, `notifysend`, `systemtray`, `snarl`, `pushbullet`, `kdialog`, `notifu`, `anybar`).
+- `notifier.implementation` = which implementation to use. (`growl`, `notificationcenter`, `simplenc`, `notifysend`, `systemtray`, `snarl`, `pushbullet`, `kdialog`, `notifu`, `anybar`, `donothing`).
 - `notifier.message.short` = true/false. Choose between a full description with each module summary or a short one just reflecting the build status. (`true` by default)
 - `notifier.threshold` = a time in second under which a build will not fire a notification. (`-1` by default meaning a notification will always be sent). If set to `10` for example, no notification will be triggered if the build ends before `10s`.
 
@@ -40,6 +40,12 @@ Windows:
 - Growl,
 - Toaster,
 - System Tray
+
+## Disable notification
+
+If for some reason you want to entirely disable notifications, you have two choices:
+- Add `<skipNotification>true</skipNotification>` in the properties of your `settings.xml`
+- Set `notifier.implementation=donothing` in `~/.m2/maven-notifier.properties`
 
 #Use multiple notifiers
 
