@@ -6,7 +6,7 @@ A collection of notifiers for Maven 3.x.
 
 If needed, configuration can be done by creating a `maven-notifier.properties` file in your `~/.m2` folder and using keys:
 
-- `notifier.implementation` = which implementation to use. (`growl`, `notificationcenter`, `simplenc`, `notifysend`, `systemtray`, `snarl`, `pushbullet`, `kdialog`, `notifu`, `anybar`, `donothing`).
+- `notifier.implementation` = which implementation to use. (`growl`, `notificationcenter`, `simplenc`, `notifysend`, `systemtray`, `snarl`, `pushbullet`, `kdialog`, `notifu`, `anybar`, `toaster`, `notify`, `burnttoast`, `slack`, `donothing`).
 - `notifier.message.short` = true/false. Choose between a full description with each module summary or a short one just reflecting the build status. (`true` by default)
 - `notifier.threshold` = a time in second under which a build will not fire a notification. (`-1` by default meaning a notification will always be sent). If set to `10` for example, no notification will be triggered if the build ends before `10s`.
 
@@ -39,6 +39,7 @@ Windows:
 - Snarl,
 - Growl,
 - Toaster,
+- BurntToast,
 - System Tray
 
 ## Disable notification
@@ -47,7 +48,7 @@ If for some reason you want to entirely disable notifications, you have two choi
 - Add `<skipNotification>true</skipNotification>` in the properties of your `settings.xml`
 - Set `notifier.implementation=donothing` in `~/.m2/maven-notifier.properties`
 
-#Use multiple notifiers
+# Use multiple notifiers
 
 You can choose to send notification to multiple notifiers at once using:
 
@@ -73,3 +74,6 @@ It is handy when you launch a long build and know that you may not be in front y
 - [Kdialog](https://github.com/jcgay/send-notification/wiki/kdialog)
 - [AnyBar](https://github.com/jcgay/send-notification/wiki/anybar)
 - [Toaster](https://github.com/jcgay/send-notification/wiki/toaster)
+- [Notify](https://github.com/jcgay/send-notification/wiki/notify)
+- [BurntToast](https://github.com/jcgay/send-notification/wiki/burnttoast)
+- [Slack](https://github.com/jcgay/send-notification/wiki/slack)
