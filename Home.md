@@ -9,6 +9,7 @@ If needed, configuration can be done by creating a `maven-notifier.properties` f
 - `notifier.implementation` = which implementation to use. (`growl`, `notificationcenter`, `simplenc`, `notifysend`, `systemtray`, `snarl`, `pushbullet`, `kdialog`, `notifu`, `anybar`, `toaster`, `notify`, `burnttoast`, `slack`, `donothing`).
 - `notifier.message.short` = true/false. Choose between a full description with each module summary or a short one just reflecting the build status. (`true` by default)
 - `notifier.threshold` = a time in second under which a build will not fire a notification. (`-1` by default meaning a notification will always be sent). If set to `10` for example, no notification will be triggered if the build ends before `10s`.
+- `notifier.timeout` = a timeout in milliseconds set to not wait for a notifier too long. (`-1` by default meaning we will wait 'indefinitely' for the notifier to be initialized).
 
 Notification can be skipped when launching Maven.
 
